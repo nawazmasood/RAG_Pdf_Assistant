@@ -24,7 +24,7 @@ from sentence_transformers import SentenceTransformer
 # Constants (change these to experiment in class)
 # -----------------------------------------------------------------------------
 EMBEDDING_MODEL_NAME = "all-MiniLM-L6-v2"   # small, fast, ~90 MB
-GROQ_MODEL_NAME = "llama-3.1-8b-instant"
+GROQ_MODEL_NAME = "openai/gpt-oss-120b"
 CHUNK_SIZE = 800        # characters per chunk
 CHUNK_OVERLAP = 100     # characters shared between neighbouring chunks
 TOP_K = 4               # number of chunks retrieved for each question
